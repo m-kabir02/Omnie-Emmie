@@ -2,6 +2,16 @@
 
 A technical showcase exploring the integration of Ambient Clinical Listening (**Art**) and Intelligent Data Consolidation (**Emmie**) within the **MyChart Central** framework.
 
+
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://omnie-emmie.streamlit.app/)
+
+> **Live Application:** [https://omnie-emmie.streamlit.app/](https://omnie-emmie.streamlit.app/)
+
+## 🎥 Project Demo
+Click the image below to watch the prototype in action, demonstrating the Art (Ambient Listening) and Emmie (Data Consolidation) modules.
+
+[![Watch the Demo](https://img.icons8.com/color/96/000000/video-playlist.png)](https://github.com/user-attachments/assets/c088da90-d351-4026-b7e5-fccd22baedca)
+
 ## 🚀 The Vision
 As Epic rolls out MyChart Central across all 50 states, the primary challenge shifts from **portal access** to **data semantic interoperability.** This project demonstrates how Generative AI can bridge the gap between fragmented health systems (e.g., Mount Sinai and NYU Langone) to create a unified, patient-centric record.
 
